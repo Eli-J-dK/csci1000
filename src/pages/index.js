@@ -22,6 +22,11 @@ export default function Home() {
         <code>src/page/teamMemberName.js</code>
 
         <div className='grid'>
+          <a href='/Yash' className='card'>
+            <h3>Yash's About Me Page &rarr;</h3>
+            <p>Click here to view Yash's personal page</p>
+          </a>
+
           <a href='/TomHolland ' className='card'>
             <h3>Example About Me Page &rarr;</h3>
             <p>Click here to navigate to an example page</p>
